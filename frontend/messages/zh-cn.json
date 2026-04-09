@@ -1,0 +1,893 @@
+{
+  "language": "简体中文",
+  "appname": "物业系统",
+  "auth": {
+    "login": {
+      "title": "欢迎回来",
+      "description": "使用微信或账号登录",
+      "login-with-wechat": "使用微信登录",
+      "or-continue-with": "或继续使用",
+      "dont-have-account": "没有账号？",
+      "username": "用户名",
+      "password": "密码",
+      "login": "登录",
+      "forgot-password": "忘记密码？",
+      "sign-up": "注册",
+      "login-success": "登录成功",
+      "username-required": "用户名不能为空",
+      "username-min": "用户名不能少于{min}个字符",
+      "username-max": "用户名不能超过{max}个字符",
+      "password-required": "密码不能为空",
+      "password-min": "密码不能少于{min}个字符",
+      "password-max": "密码不能超过{max}个字符"
+    },
+    "sign-up": {
+      "title": "注册",
+      "description": "使用手机号创建账号",
+      "phone": "手机号",
+      "phone-required": "手机号不能为空",
+      "phone-invalid": "请输入有效的手机号",
+      "sign-up": "注册",
+      "have-account": "已经有账号？",
+      "login": "登录",
+      "next": "下一步",
+      "otp-sent": "验证码已发送",
+      "sending": "发送中..."
+    },
+    "sign-up-otp": {
+      "title": "验证手机号",
+      "description": "验证码已发送至",
+      "otp": "验证码",
+      "otp-invalid": "请输入6位验证码",
+      "otp-label": "验证码",
+      "verify": "创建账号",
+      "first-name": "名",
+      "last-name": "姓",
+      "username": "用户名",
+      "username-required": "用户名不能为空",
+      "username-min": "用户名不能少于3个字符",
+      "username-max": "用户名不能超过50个字符",
+      "username-invalid": "用户名只能包含字母、数字和下划线",
+      "password": "设置密码",
+      "password-required": "密码不能为空",
+      "password-min": "密码不能少于6个字符",
+      "confirm-password": "确认密码",
+      "passwords-not-match": "两次输入的密码不一致",
+      "resend": "重新发送验证码",
+      "resending": "发送中...",
+      "resend-after": "{seconds}秒后可重新发送",
+      "back": "返回修改手机号",
+      "register-success": "账号创建成功"
+    },
+    "forgot-password": {
+      "title": "忘记密码",
+      "description": "请输入您注册时使用的手机号以接收验证码",
+      "phone": "手机号",
+      "phone-required": "手机号不能为空",
+      "phone-invalid": "请输入有效的手机号",
+      "next": "下一步",
+      "have-account": "已经有账号？",
+      "login": "登录",
+      "otp-sent": "验证码已发送"
+    },
+    "forgot-password-otp": {
+      "title": "验证手机号",
+      "description": "请检查您的手机并输入验证码",
+      "otp": "验证码",
+      "otp-invalid": "请输入6位验证码",
+      "verify": "验证",
+      "resend": "重新发送",
+      "next": "下一步"
+    },
+    "forgot-password-passwd": {
+      "title": "设置新密码",
+      "description": "请输入您的新密码",
+      "passwd": "新密码",
+      "confirm-passwd": "确认新密码",
+      "next": "完成",
+      "password-required": "密码不能为空",
+      "password-min": "密码不能少于{min}个字符",
+      "password-max": "密码不能超过{max}个字符",
+      "password-mismatch": "两次密码输入不一致",
+      "reset-success": "密码重置成功"
+    }
+  },
+  "sidebar": {
+    "user": {
+      "menu": {
+        "dashboard": "仪表盘",
+        "profile": "我的资料",
+        "fees": "我的费用",
+        "repairs": "我的报修",
+        "vehicles": "我的车辆",
+        "surveys": "投票调查",
+        "admin": "管理员"
+      },
+      "profile": {
+        "profile": "个人资料",
+        "ui-settings": "界面设置",
+        "language": "切换语言",
+        "theme-mode": "主题模式",
+        "theme-mode-dark": "深色",
+        "theme-mode-light": "浅色",
+        "theme-mode-system": "跟随系统",
+        "admin-dashboard": "切换到管理员后台",
+        "logout": "退出登录"
+      }
+    },
+    "admin": {
+      "menu": {
+        "overview": "概览",
+        "user-dashboard": "用户仪表盘",
+        "user": "用户管理",
+        "building": "楼栋管理",
+        "owner": "业主管理",
+        "fee": "收费管理",
+        "repair": "报修服务",
+        "announcement": "公告通知",
+        "images": "图片管理",
+        "vehicle": "车辆管理",
+        "survey": "投票调查",
+        "otp": "短信验证码",
+        "flow": "关系视图",
+        "config": "应用配置"
+      }
+    }
+  },
+  "admin": {
+    "user": {
+      "title": "用户管理",
+      "description": "查看并管理系统中的所有用户",
+      "search": "按用户名、姓名或邮箱搜索...",
+      "add-user": "添加用户",
+      "no-users": "未找到用户",
+      "pagination": {
+        "summary": "显示第 {start}–{end} 条，共 {total} 名用户"
+      },
+      "stats": {
+        "total": "用户总数",
+        "active": "活跃",
+        "inactive": "停用"
+      },
+      "columns": {
+        "id": "ID",
+        "username": "用户名",
+        "name": "姓名",
+        "email": "邮箱",
+        "role": "角色",
+        "status": "状态",
+        "created-at": "创建时间",
+        "actions": "操作"
+      },
+      "status": {
+        "enabled": "活跃",
+        "disabled": "停用"
+      },
+      "form": {
+        "create-title": "创建用户",
+        "create-description": "在系统中添加新用户账号",
+        "edit-title": "编辑用户",
+        "edit-description": "更新用户账号信息",
+        "username": "用户名",
+        "username-min": "用户名不能少于{min}个字符",
+        "username-max": "用户名不能超过{max}个字符",
+        "password": "密码",
+        "password-min": "密码不能少于{min}个字符",
+        "email": "邮箱",
+        "email-invalid": "请输入有效的邮箱地址",
+        "first-name": "名",
+        "last-name": "姓",
+        "role": "角色",
+        "role-placeholder": "选择角色",
+        "role-user": "用户",
+        "role-admin": "管理员",
+        "status": "状态",
+        "status-placeholder": "选择状态",
+        "enabled": "活跃",
+        "disabled": "停用",
+        "save": "保存",
+        "cancel": "取消",
+        "create-success": "用户创建成功",
+        "update-success": "用户更新成功"
+      },
+      "delete": {
+        "title": "删除用户",
+        "description": "确定要删除用户 \"{username}\" 吗？此操作无法撤销。",
+        "confirm": "删除",
+        "cancel": "取消",
+        "success": "用户删除成功"
+      }
+    },
+    "house": {
+      "title": "房屋列表",
+      "description": "按楼层查看房屋信息",
+      "no-data": "暂无房屋数据，请点击生成房屋",
+      "view-houses": "查看房屋",
+      "generate": "生成房屋",
+      "generate-title": "批量生成房屋",
+      "generate-description": "根据楼层数和每层户数自动生成房屋记录",
+      "generate-confirm": "生成",
+      "generate-success": "房屋生成成功",
+      "floors": "楼层数",
+      "units-per-floor": "每层户数",
+      "units-short": "户",
+      "floor-config-title": "楼层配置",
+      "edit-floor-config": "编辑楼层",
+      "save-floor-config": "保存楼层",
+      "add-floor": "新增楼层",
+      "floor-no": "楼层号",
+      "floor-no-invalid": "楼层号必须是大于 0 的整数",
+      "floor-no-duplicate": "楼层号不能重复",
+      "floor-config-tip": "可以单独设置每层户数，也可以直接新增或删除楼层。",
+      "units-invalid": "每层户数必须是 1 到 50 的整数",
+      "no-owner": "暂无绑定业主",
+      "unbind-owner": "取消绑定业主",
+      "unbind-owner-success": "业主解绑成功",
+      "edit-title": "编辑房屋",
+      "edit-description": "修改房屋面积和状态",
+      "area": "建筑面积（㎡）",
+      "update-success": "房屋更新成功",
+      "save": "保存",
+      "cancel": "取消",
+      "floor": "{floor} 楼",
+      "status": {
+        "label": "状态",
+        "vacant": "空置",
+        "occupied": "已入住",
+        "reserved": "已预定"
+      },
+      "stats": {
+        "total": "房屋总数",
+        "occupied": "已入住",
+        "vacant": "空置",
+        "reserved": "已预定"
+      }
+    },
+    "building": {
+      "title": "楼栋管理",
+      "description": "管理小区楼栋信息",
+      "search": "搜索小区名称或楼栋号...",
+      "add": "添加楼栋",
+      "no-data": "暂无楼栋数据",
+      "stats": {
+        "total": "楼栋总数"
+      },
+      "columns": {
+        "id": "ID",
+        "community-name": "小区名称",
+        "building-no": "楼栋号",
+        "total-floors": "楼层数",
+        "total-houses": "房屋总数",
+        "description": "备注",
+        "created-at": "创建时间",
+        "actions": "操作"
+      },
+      "form": {
+        "create-title": "添加楼栋",
+        "create-description": "添加新的楼栋信息",
+        "edit-title": "编辑楼栋",
+        "edit-description": "更新楼栋信息",
+        "community-name": "小区名称",
+        "community-name-required": "请输入小区名称",
+        "building-no": "楼栋号",
+        "building-no-required": "请输入楼栋号",
+        "description": "备注",
+        "save": "保存",
+        "cancel": "取消",
+        "create-success": "楼栋添加成功",
+        "update-success": "楼栋更新成功"
+      },
+      "delete": {
+        "title": "删除楼栋",
+        "description": "确定要删除楼栋 \"{name}\" 吗？此操作无法撤销。",
+        "confirm": "删除",
+        "cancel": "取消",
+        "success": "楼栋删除成功"
+      }
+    },
+    "owner": {
+      "title": "业主管理",
+      "description": "管理业主信息",
+      "search": "搜索业主姓名、电话或房间号...",
+      "add": "添加业主",
+      "no-data": "暂无业主数据",
+      "stats": {
+        "total": "业主总数"
+      },
+      "columns": {
+        "id": "ID",
+        "name": "姓名",
+        "phone": "电话",
+        "unit": "所在位置",
+        "email": "邮箱",
+        "user": "绑定用户",
+        "created-at": "创建时间",
+        "actions": "操作"
+      },
+      "form": {
+        "create-title": "添加业主",
+        "create-description": "添加新的业主信息",
+        "edit-title": "编辑业主",
+        "edit-description": "更新业主信息",
+        "name": "姓名",
+        "name-required": "请输入姓名",
+        "phone": "联系电话",
+        "email": "邮箱",
+        "email-invalid": "请输入有效的邮箱地址",
+        "building": "所属楼栋",
+        "building-placeholder": "选择楼栋",
+        "house": "关联房屋",
+        "house-placeholder": "选择房屋",
+        "id-card": "身份证号",
+        "save": "保存",
+        "cancel": "取消",
+        "create-success": "业主添加成功",
+        "update-success": "业主更新成功"
+      },
+      "delete": {
+        "title": "删除业主",
+        "description": "确定要删除业主 \"{name}\" 吗？此操作无法撤销。",
+        "confirm": "删除",
+        "cancel": "取消",
+        "success": "业主删除成功"
+      },
+      "bind": {
+        "title": "绑定用户",
+        "description": "将业主 \"{name}\" 与系统账号关联",
+        "user-placeholder": "选择用户",
+        "confirm": "绑定",
+        "cancel": "取消",
+        "success": "绑定成功",
+        "unbind-success": "解绑成功",
+        "unbind-title": "解除绑定"
+      }
+    },
+    "fee": {
+      "title": "收费管理",
+      "description": "管理业主缴费记录",
+      "search": "搜索收费类型或业主...",
+      "add": "添加收费",
+      "no-data": "暂无收费记录",
+      "stats": {
+        "total": "收费总数",
+        "unpaid": "待缴",
+        "paid": "已缴"
+      },
+      "columns": {
+        "id": "ID",
+        "owner": "业主",
+        "fee-type": "收费类型",
+        "amount": "金额",
+        "status": "状态",
+        "due-date": "截止日期",
+        "actions": "操作"
+      },
+      "status": {
+        "unpaid": "待缴",
+        "paid": "已缴",
+        "overdue": "逾期",
+        "cancelled": "已取消"
+      },
+      "form": {
+        "create-title": "添加收费",
+        "create-description": "添加新的收费记录",
+        "edit-title": "编辑收费",
+        "edit-description": "更新收费信息",
+        "owner": "业主",
+        "owner-placeholder": "选择业主",
+        "fee-type": "收费类型",
+        "fee-type-placeholder": "选择收费类型",
+        "fee-type-required": "请选择收费类型",
+        "amount": "金额（元）",
+        "amount-positive": "金额必须大于0",
+        "status": "状态",
+        "due-date": "截止日期",
+        "description": "备注",
+        "save": "保存",
+        "cancel": "取消",
+        "create-success": "收费记录添加成功",
+        "update-success": "收费记录更新成功"
+      },
+      "delete": {
+        "title": "删除收费记录",
+        "description": "确定要删除 {owner} 的 {type} 收费记录吗？此操作无法撤销。",
+        "confirm": "删除",
+        "cancel": "取消",
+        "success": "收费记录删除成功"
+      }
+    },
+    "repair": {
+      "title": "报修服务",
+      "description": "管理业主报修工单",
+      "search": "搜索标题、业主或状态...",
+      "add": "新建工单",
+      "no-data": "暂无报修工单",
+      "stats": {
+        "total": "工单总数",
+        "pending": "待处理",
+        "in-progress": "处理中"
+      },
+      "columns": {
+        "id": "ID",
+        "title": "标题",
+        "owner": "提交人",
+        "priority": "优先级",
+        "status": "状态",
+        "handler": "处理人",
+        "image": "图片",
+        "rating": "评价",
+        "created-at": "创建时间",
+        "actions": "操作"
+      },
+      "priority": {
+        "low": "低",
+        "normal": "普通",
+        "high": "高",
+        "urgent": "紧急"
+      },
+      "status": {
+        "pending": "待处理",
+        "in-progress": "处理中",
+        "resolved": "已解决",
+        "closed": "已关闭"
+      },
+      "form": {
+        "create-title": "新建报修工单",
+        "create-description": "提交新的报修请求",
+        "edit-title": "编辑工单",
+        "edit-description": "更新报修工单信息",
+        "owner": "业主",
+        "owner-placeholder": "选择业主",
+        "title": "标题",
+        "title-required": "请输入标题",
+        "description": "详情描述",
+        "priority": "优先级",
+        "status": "状态",
+        "handler": "处理人",
+        "handler-placeholder": "选择处理人",
+        "save": "保存",
+        "cancel": "取消",
+        "create-success": "工单创建成功",
+        "update-success": "工单更新成功"
+      },
+      "delete": {
+        "title": "删除工单",
+        "description": "确定要删除工单 \"{title}\" 吗？此操作无法撤销。",
+        "confirm": "删除",
+        "cancel": "取消",
+        "success": "工单删除成功"
+      }
+    },
+    "announcement": {
+      "title": "公告通知",
+      "description": "发布和管理小区公告",
+      "search": "搜索公告标题或类型...",
+      "add": "发布公告",
+      "no-data": "暂无公告",
+      "stats": {
+        "total": "公告总数",
+        "urgent": "紧急公告"
+      },
+      "columns": {
+        "id": "ID",
+        "title": "标题",
+        "type": "类型",
+        "author": "发布人",
+        "published-at": "发布时间",
+        "expires-at": "过期时间",
+        "actions": "操作"
+      },
+      "type": {
+        "notice": "通知",
+        "urgent": "紧急",
+        "event": "活动"
+      },
+      "form": {
+        "create-title": "发布公告",
+        "create-description": "发布新的公告通知",
+        "edit-title": "编辑公告",
+        "edit-description": "更新公告内容",
+        "title": "标题",
+        "title-required": "请输入标题",
+        "content": "内容",
+        "content-required": "请输入内容",
+        "type": "类型",
+        "published-at": "发布时间",
+        "expires-at": "过期时间",
+        "save": "保存",
+        "cancel": "取消",
+        "create-success": "公告发布成功",
+        "update-success": "公告更新成功"
+      },
+      "delete": {
+        "title": "删除公告",
+        "description": "确定要删除公告 \"{title}\" 吗？此操作无法撤销。",
+        "confirm": "删除",
+        "cancel": "取消",
+        "success": "公告删除成功"
+      }
+    },
+    "images": {
+      "title": "图片管理",
+      "description": "查看和管理所有已上传的图片",
+      "no-data": "暂无已上传图片",
+      "copy-url": "复制链接",
+      "copied": "已复制",
+      "copy-failed": "复制失败，请手动复制",
+      "upload": {
+        "button": "上传图片",
+        "uploading": "上传中...",
+        "success": "图片上传成功"
+      },
+      "pagination": {
+        "summary": "显示第 {start}-{end} 条，共 {total} 张（第 {current}/{pages} 页）"
+      },
+      "stats": {
+        "total": "图片总数",
+        "total-size": "占用空间"
+      },
+      "delete": {
+        "title": "删除图片",
+        "description": "确定要删除图片 \"{filename}\" 吗？公告中引用此图片的内容将无法显示。",
+        "confirm": "删除",
+        "cancel": "取消",
+        "success": "图片删除成功"
+      }
+    },
+    "vehicle": {
+      "title": "车辆管理",
+      "description": "管理业主名下车辆与停车位信息",
+      "search": "搜索车牌号或业主...",
+      "add": "添加车辆",
+      "no-data": "暂无车辆记录",
+      "stats": {
+        "total": "车辆总数"
+      },
+      "columns": {
+        "id": "ID",
+        "plate-no": "车牌号",
+        "brand": "品牌",
+        "color": "颜色",
+        "owner": "所属业主",
+        "parking-no": "停车位",
+        "created-at": "登记时间",
+        "actions": "操作"
+      },
+      "form": {
+        "create-title": "添加车辆",
+        "create-description": "为业主登记新车辆",
+        "edit-title": "编辑车辆",
+        "edit-description": "更新车辆信息",
+        "owner": "所属业主",
+        "owner-placeholder": "选择业主",
+        "owner-required": "请选择所属业主",
+        "plate-no": "车牌号",
+        "plate-no-required": "请输入车牌号",
+        "plate-no-max": "车牌号不能超过{max}个字符",
+        "brand": "品牌",
+        "color": "颜色",
+        "parking-no": "停车位编号",
+        "save": "保存",
+        "cancel": "取消",
+        "create-success": "车辆添加成功",
+        "update-success": "车辆更新成功"
+      },
+      "delete": {
+        "title": "删除车辆",
+        "description": "确定要删除车牌号为 \"{plateNo}\" 的车辆吗？此操作无法撤销。",
+        "confirm": "删除",
+        "cancel": "取消",
+        "success": "车辆删除成功"
+      }
+    },
+    "survey": {
+      "title": "投票调查",
+      "description": "创建和管理社区投票与问卷",
+      "search": "搜索标题...",
+      "add": "创建投票",
+      "no-data": "暂无投票",
+      "stats": {
+        "total": "投票总数",
+        "active": "进行中",
+        "closed": "已结束"
+      },
+      "columns": {
+        "id": "ID",
+        "title": "标题",
+        "type": "类型",
+        "status": "状态",
+        "end-at": "截止时间",
+        "responses": "参与人数",
+        "actions": "操作"
+      },
+      "type": {
+        "vote": "投票",
+        "survey": "问卷"
+      },
+      "status": {
+        "active": "进行中",
+        "closed": "已结束"
+      },
+      "form": {
+        "create-title": "创建投票",
+        "create-description": "发起新的投票或问卷",
+        "edit-title": "编辑投票",
+        "edit-description": "更新投票内容",
+        "title": "标题",
+        "title-required": "请输入标题",
+        "description": "说明",
+        "type": "类型",
+        "end-at": "截止时间",
+        "options": "选项",
+        "option-placeholder": "输入选项内容",
+        "add-option": "添加选项",
+        "save": "保存",
+        "cancel": "取消",
+        "create-success": "投票创建成功",
+        "update-success": "投票更新成功"
+      },
+      "delete": {
+        "title": "删除投票",
+        "description": "确定要删除投票 \"{title}\" 吗？此操作无法撤销。",
+        "confirm": "删除",
+        "cancel": "取消",
+        "success": "投票删除成功"
+      },
+      "results": {
+        "title": "投票结果",
+        "votes": "{count} 票",
+        "no-data": "暂无投票数据"
+      },
+      "close": "关闭投票",
+      "close-confirm": "确定要关闭此投票吗？关闭后业主将无法继续投票。",
+      "close-success": "投票已关闭"
+    },
+    "flow": {
+      "title": "关系视图",
+      "description": "楼栋 → 业主 → 收费 / 报修 层级关系图",
+      "legend-building": "楼栋",
+      "legend-owner": "业主",
+      "legend-fee": "收费",
+      "legend-repair": "报修",
+      "node-no-unit": "暂无房间信息",
+      "node-floors": "{count} 层",
+      "node-units": "{count} 套房屋",
+      "controls-fit": "适应视图",
+      "controls-zoom-in": "放大",
+      "controls-zoom-out": "缩小",
+      "controls-refresh": "刷新数据",
+      "detail-building": "楼栋详情",
+      "detail-owner": "业主详情",
+      "detail-fee": "收费详情",
+      "detail-repair": "报修详情",
+      "detail-edit": "编辑",
+      "field-id": "ID",
+      "field-community-name": "小区名称",
+      "field-building-no": "楼栋号",
+      "field-total-floors": "楼层数",
+      "field-total-houses": "房屋总数",
+      "field-description": "备注",
+      "field-created-at": "创建时间",
+      "field-name": "姓名",
+      "field-phone": "电话",
+      "field-email": "邮箱",
+      "field-community": "小区",
+      "field-building": "楼栋",
+      "field-house-no": "房号",
+      "field-id-card": "身份证",
+      "field-owner": "业主",
+      "field-fee-type": "收费类型",
+      "field-amount": "金额",
+      "field-status": "状态",
+      "field-due-date": "截止日期",
+      "field-paid-at": "缴费时间",
+      "field-title": "标题",
+      "field-priority": "优先级",
+      "field-handler": "处理人",
+      "field-resolved-at": "解决时间"
+    }
+  },
+  "dashboard": {
+    "title": "我的首页",
+    "welcome": "欢迎回来",
+    "owner-info": "我的房产",
+    "no-owner": "暂未关联房产信息",
+    "no-owner-hint": "请联系管理员将您的账号与房产信息关联",
+    "building": "楼栋",
+    "unit": "房间号",
+    "recent-fees": "近期费用",
+    "recent-repairs": "我的报修",
+    "announcements": "最新公告",
+    "no-fees": "暂无费用记录",
+    "no-repairs": "暂无报修记录",
+    "no-announcements": "暂无公告",
+    "due-date": "截止日期",
+    "paid-at": "缴费时间",
+    "priority": "优先级",
+    "created-at": "提交时间",
+    "detail-announcement": "公告详情",
+    "detail-fee": "费用详情",
+    "detail-repair": "报修详情",
+    "building-label": "{no}栋"
+  },
+  "admin-config": {
+    "title": "应用配置",
+    "description": "管理应用的全局配置项",
+    "update-success": "配置已更新",
+    "enabled": "已启用",
+    "disabled": "已禁用",
+    "items": {
+      "allow_phone_register": {
+        "title": "手机号注册",
+        "description": "允许用户通过手机号注册账号"
+      },
+      "allow_username_register": {
+        "title": "用户名注册",
+        "description": "允许用户通过用户名和邮箱注册账号"
+      },
+      "allow_account_recovery": {
+        "title": "账号找回",
+        "description": "允许用户通过手机号重置密码"
+      },
+      "allow_wechat_login": {
+        "title": "微信登录",
+        "description": "允许用户通过微信扫码登录，关闭后登录页将隐藏微信登录按钮"
+      }
+    }
+  },
+  "admin-overview": {
+    "title": "仪表盘概览",
+    "description": "系统数据汇总",
+    "total-owners": "业主总数",
+    "total-buildings": "楼栋总数",
+    "monthly-fee": "本月已收费",
+    "pending-repairs": "待处理报修",
+    "pending-workorders": "处理中工单",
+    "monthly-announcements": "本月新增公告",
+    "fee-trend": "近6个月费用趋势",
+    "repair-status": "报修工单状态",
+    "quick-links": "快捷入口",
+    "chart-paid": "已缴",
+    "chart-unpaid": "待缴",
+    "chart-overdue": "逾期",
+    "status-pending": "待处理",
+    "status-in-progress": "处理中",
+    "status-resolved": "已解决",
+    "status-closed": "已关闭",
+    "no-repair-data": "暂无报修数据",
+    "goto-users": "用户管理",
+    "goto-buildings": "楼栋管理",
+    "goto-owners": "业主管理",
+    "goto-fees": "收费管理",
+    "goto-repairs": "报修服务",
+    "goto-announcements": "公告通知"
+  },
+  "user-fees": {
+    "title": "我的费用",
+    "description": "查看并缴纳物业相关费用",
+    "tab-all": "全部",
+    "tab-unpaid": "待缴",
+    "tab-paid": "已缴",
+    "tab-overdue": "逾期",
+    "no-data": "暂无费用记录",
+    "columns": {
+      "fee-type": "费用类型",
+      "amount": "金额",
+      "status": "状态",
+      "due-date": "截止日期",
+      "actions": "操作"
+    },
+    "pay": "立即缴费",
+    "pay-dialog-title": "确认缴费",
+    "pay-dialog-description": "确定要缴纳 {feeType} 费用 ¥{amount} 吗？",
+    "pay-confirm": "确认缴费",
+    "pay-cancel": "取消",
+    "pay-success": "缴费成功",
+    "pay-error": "缴费失败，请重试"
+  },
+  "user-repairs": {
+    "title": "我的报修",
+    "description": "查看报修工单进度",
+    "tab-all": "全部",
+    "tab-pending": "待处理",
+    "tab-in-progress": "处理中",
+    "tab-resolved": "待评价",
+    "tab-closed": "已关闭",
+    "no-data": "暂无报修记录",
+    "columns": {
+      "title": "标题",
+      "priority": "优先级",
+      "status": "状态",
+      "handler": "处理人",
+      "created-at": "提交时间",
+      "actions": "操作"
+    },
+    "rate": "去评价",
+    "rated": "已评价",
+    "rating-dialog-title": "服务评价",
+    "rating-dialog-description": "请对本次报修服务进行评分",
+    "rating-score": "评分",
+    "rating-comment": "留言（可选）",
+    "rating-comment-placeholder": "写下您对本次服务的评价...",
+    "rating-confirm": "提交评价",
+    "rating-cancel": "取消",
+    "rating-success": "评价提交成功",
+    "rating-error": "评价提交失败，请重试",
+    "handler-label": "处理人"
+  },
+  "user-vehicles": {
+    "title": "我的车辆",
+    "description": "查看名下车辆与停车位信息",
+    "no-data": "暂无车辆信息",
+    "no-data-hint": "如需登记车辆，请联系物业管理员",
+    "plate-no": "车牌号",
+    "brand": "品牌",
+    "color": "颜色",
+    "parking-no": "停车位",
+    "created-at": "登记时间",
+    "no-parking": "未分配"
+  },
+  "user-surveys": {
+    "title": "投票调查",
+    "description": "参与社区投票与问卷调查",
+    "tab-active": "进行中",
+    "tab-closed": "已结束",
+    "no-data": "暂无投票",
+    "ends-at": "截止：{date}",
+    "voted": "已投票",
+    "vote": "参与投票",
+    "vote-dialog-title": "参与投票",
+    "vote-submit": "提交投票",
+    "vote-cancel": "取消",
+    "vote-success": "投票成功",
+    "already-voted": "您已参与此次投票",
+    "results-votes": "{count} 票",
+    "closed-label": "已结束",
+    "type-vote": "投票",
+    "type-survey": "问卷"
+  },
+  "profile": {
+    "title": "我的资料",
+    "description": "查看并更新您的个人资料",
+    "account-info": "账号信息",
+    "account-info-description": "您的账号详情与注册信息",
+    "personal-info": "个人信息",
+    "personal-info-description": "更新您的姓名和邮箱地址",
+    "username": "用户名",
+    "email": "邮箱",
+    "email-placeholder": "请输入邮箱地址",
+    "email-invalid": "请输入有效的邮箱地址",
+    "phone": "手机号",
+    "first-name": "名",
+    "last-name": "姓",
+    "edit": "编辑资料",
+    "cancel": "取消",
+    "save": "保存更改",
+    "update-success": "资料更新成功",
+    "no-email": "未设置邮箱",
+    "no-phone": "未设置手机号",
+    "member-since": "注册时间",
+    "last-updated": "最后更新",
+    "status-active": "活跃",
+    "status-inactive": "停用",
+    "change-password": "修改密码",
+    "current-password": "当前密码",
+    "current-password-required": "请输入当前密码",
+    "new-password": "新密码",
+    "new-password-min": "新密码不能少于6个字符",
+    "confirm-password": "确认新密码",
+    "passwords-not-match": "两次输入的密码不一致",
+    "change-password-success": "密码修改成功"
+  },
+  "chat-widget": {
+    "title": "智能客服",
+    "welcome": "你好，我是物业 AI 助手。你可以问我缴费、报修、公告相关问题。",
+    "typing": "AI 正在输入...",
+    "input-placeholder": "输入问题并回车...",
+    "login-required": "请先登录后再使用 AI 助手",
+    "service-error": "AI 服务异常",
+    "service-unavailable": "AI 服务暂不可用",
+    "empty-reply": "未获取到回复，请重试。",
+    "request-failed": "请求失败："
+  }
+}

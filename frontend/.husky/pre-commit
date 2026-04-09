@@ -1,0 +1,4 @@
+#!/usr/bin/env sh
+
+export PATH="$(pwd)/frontend/node_modules/.bin:$PATH"
+frontend/node_modules/.bin/lint-staged --config frontend/.lintstagedrc.mjs

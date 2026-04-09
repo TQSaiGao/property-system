@@ -1,0 +1,894 @@
+{
+  "language": "English",
+  "appname": "Property System",
+  "auth": {
+    "login": {
+      "title": "Welcome back",
+      "description": "Login with your WeChat or account",
+      "login-with-wechat": "Login with WeChat",
+      "or-continue-with": "Or continue with",
+      "dont-have-account": "Don't have an account?",
+      "username": "Username",
+      "phone": "Phone",
+      "password": "Password",
+      "login": "Login",
+      "forgot-password": "Forgot your password?",
+      "sign-up": "Sign up",
+      "login-success": "Login success",
+      "username-required": "Username is required",
+      "username-min": "Username must be at least {min} characters",
+      "username-max": "Username must be less than {max} characters",
+      "password-required": "Password is required",
+      "password-min": "Password must be at least {min} characters",
+      "password-max": "Password must be less than {max} characters"
+    },
+    "sign-up": {
+      "title": "Sign up",
+      "description": "Create an account via your phone number",
+      "phone": "Phone",
+      "phone-required": "Phone number is required",
+      "phone-invalid": "Please enter a valid phone number",
+      "sign-up": "Sign up",
+      "have-account": "Have an account?",
+      "login": "Login",
+      "next": "Next",
+      "otp-sent": "Verification code sent",
+      "sending": "Sending..."
+    },
+    "sign-up-otp": {
+      "title": "Verify phone number",
+      "description": "A verification code has been sent to",
+      "otp": "OTP",
+      "otp-invalid": "Please enter the 6-digit verification code",
+      "otp-label": "Verification Code",
+      "verify": "Create Account",
+      "first-name": "First Name",
+      "last-name": "Last Name",
+      "username": "Username",
+      "username-required": "Username is required",
+      "username-min": "Username must be at least 3 characters",
+      "username-max": "Username cannot exceed 50 characters",
+      "username-invalid": "Username can only contain letters, numbers and underscores",
+      "password": "Set Password",
+      "password-required": "Password is required",
+      "password-min": "Password must be at least 6 characters",
+      "confirm-password": "Confirm Password",
+      "passwords-not-match": "Passwords do not match",
+      "resend": "Resend verification code",
+      "resending": "Sending...",
+      "resend-after": "Resend in {seconds}s",
+      "back": "Back to edit phone number",
+      "register-success": "Account created successfully"
+    },
+    "forgot-password": {
+      "title": "Forgot password",
+      "description": "Enter your registered phone number to receive a verification code",
+      "phone": "Phone",
+      "phone-required": "Phone number is required",
+      "phone-invalid": "Please enter a valid phone number",
+      "next": "Next",
+      "have-account": "Have an account?",
+      "login": "Login",
+      "otp-sent": "Verification code sent"
+    },
+    "forgot-password-otp": {
+      "title": "Verify phone number",
+      "description": "Please check your phone and enter the verification code",
+      "otp": "OTP",
+      "otp-invalid": "Please enter the 6-digit verification code",
+      "verify": "Verify",
+      "resend": "Resend",
+      "next": "Next"
+    },
+    "forgot-password-passwd": {
+      "title": "Set new password",
+      "description": "Please enter your new password",
+      "passwd": "New password",
+      "confirm-passwd": "Confirm new password",
+      "next": "Complete",
+      "password-required": "Password is required",
+      "password-min": "Password must be at least {min} characters",
+      "password-max": "Password must be less than {max} characters",
+      "password-mismatch": "Passwords do not match",
+      "reset-success": "Password reset successfully"
+    }
+  },
+  "sidebar": {
+    "user": {
+      "menu": {
+        "dashboard": "Dashboard",
+        "profile": "My Profile",
+        "fees": "My Fees",
+        "repairs": "My Repairs",
+        "vehicles": "My Vehicles",
+        "surveys": "Surveys",
+        "admin": "Admin"
+      },
+      "profile": {
+        "profile": "My Profile",
+        "ui-settings": "UI Settings",
+        "language": "Switch Language",
+        "theme-mode": "Theme Mode",
+        "theme-mode-dark": "Dark",
+        "theme-mode-light": "Light",
+        "theme-mode-system": "As System",
+        "admin-dashboard": "Switch to Admin",
+        "logout": "Logout"
+      }
+    },
+    "admin": {
+      "menu": {
+        "overview": "Overview",
+        "user-dashboard": "User Dashboard",
+        "user": "User Management",
+        "building": "Building Management",
+        "owner": "Owner Management",
+        "fee": "Fee Management",
+        "repair": "Repair Service",
+        "announcement": "Announcements",
+        "images": "Image Library",
+        "vehicle": "Vehicle Management",
+        "survey": "Surveys",
+        "otp": "SMS Codes",
+        "flow": "Flow View",
+        "config": "App Config"
+      }
+    }
+  },
+  "admin": {
+    "user": {
+      "title": "User Management",
+      "description": "View and manage all users in the system",
+      "search": "Search by username, name or email...",
+      "add-user": "Add User",
+      "no-users": "No users found",
+      "pagination": {
+        "summary": "Showing {start}–{end} of {total} users"
+      },
+      "stats": {
+        "total": "Total Users",
+        "active": "Active",
+        "inactive": "Inactive"
+      },
+      "columns": {
+        "id": "ID",
+        "username": "Username",
+        "name": "Name",
+        "email": "Email",
+        "role": "Role",
+        "status": "Status",
+        "created-at": "Created At",
+        "actions": "Actions"
+      },
+      "status": {
+        "enabled": "Active",
+        "disabled": "Disabled"
+      },
+      "form": {
+        "create-title": "Create User",
+        "create-description": "Add a new user account to the system",
+        "edit-title": "Edit User",
+        "edit-description": "Update user account information",
+        "username": "Username",
+        "username-min": "Username must be at least {min} characters",
+        "username-max": "Username must be less than {max} characters",
+        "password": "Password",
+        "password-min": "Password must be at least {min} characters",
+        "email": "Email",
+        "email-invalid": "Please enter a valid email address",
+        "first-name": "First Name",
+        "last-name": "Last Name",
+        "role": "Role",
+        "role-placeholder": "Select role",
+        "role-user": "User",
+        "role-admin": "Admin",
+        "status": "Status",
+        "status-placeholder": "Select status",
+        "enabled": "Active",
+        "disabled": "Disabled",
+        "save": "Save",
+        "cancel": "Cancel",
+        "create-success": "User created successfully",
+        "update-success": "User updated successfully"
+      },
+      "delete": {
+        "title": "Delete User",
+        "description": "Are you sure you want to delete \"{username}\"? This action cannot be undone.",
+        "confirm": "Delete",
+        "cancel": "Cancel",
+        "success": "User deleted successfully"
+      }
+    },
+    "house": {
+      "title": "Houses",
+      "description": "View houses grouped by floor",
+      "no-data": "No houses found. Click generate to create houses.",
+      "view-houses": "View Houses",
+      "generate": "Generate Houses",
+      "generate-title": "Generate Houses in Bulk",
+      "generate-description": "Auto-generate house records based on floors and units per floor",
+      "generate-confirm": "Generate",
+      "generate-success": "Houses generated successfully",
+      "floors": "Number of Floors",
+      "units-per-floor": "Units per Floor",
+      "units-short": "units",
+      "floor-config-title": "Floor Configuration",
+      "edit-floor-config": "Edit Floors",
+      "save-floor-config": "Save Floors",
+      "add-floor": "Add Floor",
+      "floor-no": "Floor No.",
+      "floor-no-invalid": "Floor number must be a positive integer",
+      "floor-no-duplicate": "Floor numbers cannot repeat",
+      "floor-config-tip": "You can add or remove floors and set different unit counts for each floor.",
+      "units-invalid": "Units per floor must be an integer between 1 and 50",
+      "no-owner": "No owner assigned",
+      "unbind-owner": "Unbind Owner",
+      "unbind-owner-success": "Owner unbound successfully",
+      "edit-title": "Edit House",
+      "edit-description": "Update house area and status",
+      "area": "Floor Area (㎡)",
+      "update-success": "House updated successfully",
+      "save": "Save",
+      "cancel": "Cancel",
+      "floor": "Floor {floor}",
+      "status": {
+        "label": "Status",
+        "vacant": "Vacant",
+        "occupied": "Occupied",
+        "reserved": "Reserved"
+      },
+      "stats": {
+        "total": "Total Houses",
+        "occupied": "Occupied",
+        "vacant": "Vacant",
+        "reserved": "Reserved"
+      }
+    },
+    "building": {
+      "title": "Building Management",
+      "description": "Manage community buildings",
+      "search": "Search by community name or building number...",
+      "add": "Add Building",
+      "no-data": "No buildings found",
+      "stats": {
+        "total": "Total Buildings"
+      },
+      "columns": {
+        "id": "ID",
+        "community-name": "Community",
+        "building-no": "Building No.",
+        "total-floors": "Floors",
+        "total-houses": "Total Units",
+        "description": "Description",
+        "created-at": "Created At",
+        "actions": "Actions"
+      },
+      "form": {
+        "create-title": "Add Building",
+        "create-description": "Add a new building to the community",
+        "edit-title": "Edit Building",
+        "edit-description": "Update building information",
+        "community-name": "Community Name",
+        "community-name-required": "Community name is required",
+        "building-no": "Building Number",
+        "building-no-required": "Building number is required",
+        "description": "Description",
+        "save": "Save",
+        "cancel": "Cancel",
+        "create-success": "Building added successfully",
+        "update-success": "Building updated successfully"
+      },
+      "delete": {
+        "title": "Delete Building",
+        "description": "Are you sure you want to delete \"{name}\"? This action cannot be undone.",
+        "confirm": "Delete",
+        "cancel": "Cancel",
+        "success": "Building deleted successfully"
+      }
+    },
+    "owner": {
+      "title": "Owner Management",
+      "description": "Manage owner information",
+      "search": "Search by name, phone or unit...",
+      "add": "Add Owner",
+      "no-data": "No owners found",
+      "stats": {
+        "total": "Total Owners"
+      },
+      "columns": {
+        "id": "ID",
+        "name": "Name",
+        "phone": "Phone",
+        "unit": "Location",
+        "email": "Email",
+        "user": "Bound User",
+        "created-at": "Created At",
+        "actions": "Actions"
+      },
+      "form": {
+        "create-title": "Add Owner",
+        "create-description": "Add a new owner",
+        "edit-title": "Edit Owner",
+        "edit-description": "Update owner information",
+        "name": "Name",
+        "name-required": "Name is required",
+        "phone": "Phone",
+        "email": "Email",
+        "email-invalid": "Please enter a valid email address",
+        "building": "Building",
+        "building-placeholder": "Select building",
+        "house": "House",
+        "house-placeholder": "Select house",
+        "id-card": "ID Card",
+        "save": "Save",
+        "cancel": "Cancel",
+        "create-success": "Owner added successfully",
+        "update-success": "Owner updated successfully"
+      },
+      "delete": {
+        "title": "Delete Owner",
+        "description": "Are you sure you want to delete \"{name}\"? This action cannot be undone.",
+        "confirm": "Delete",
+        "cancel": "Cancel",
+        "success": "Owner deleted successfully"
+      },
+      "bind": {
+        "title": "Bind User",
+        "description": "Link owner \"{name}\" to a system account",
+        "user-placeholder": "Select user",
+        "confirm": "Bind",
+        "cancel": "Cancel",
+        "success": "Bound successfully",
+        "unbind-success": "Unbound successfully",
+        "unbind-title": "Unbind User"
+      }
+    },
+    "fee": {
+      "title": "Fee Management",
+      "description": "Manage owner fee records",
+      "search": "Search by fee type or owner...",
+      "add": "Add Fee",
+      "no-data": "No fee records found",
+      "stats": {
+        "total": "Total Fees",
+        "unpaid": "Unpaid",
+        "paid": "Paid"
+      },
+      "columns": {
+        "id": "ID",
+        "owner": "Owner",
+        "fee-type": "Fee Type",
+        "amount": "Amount",
+        "status": "Status",
+        "due-date": "Due Date",
+        "actions": "Actions"
+      },
+      "status": {
+        "unpaid": "Unpaid",
+        "paid": "Paid",
+        "overdue": "Overdue",
+        "cancelled": "Cancelled"
+      },
+      "form": {
+        "create-title": "Add Fee",
+        "create-description": "Add a new fee record",
+        "edit-title": "Edit Fee",
+        "edit-description": "Update fee information",
+        "owner": "Owner",
+        "owner-placeholder": "Select owner",
+        "fee-type": "Fee Type",
+        "fee-type-placeholder": "Select fee type",
+        "fee-type-required": "Fee type is required",
+        "amount": "Amount (¥)",
+        "amount-positive": "Amount must be greater than 0",
+        "status": "Status",
+        "due-date": "Due Date",
+        "description": "Description",
+        "save": "Save",
+        "cancel": "Cancel",
+        "create-success": "Fee record added successfully",
+        "update-success": "Fee record updated successfully"
+      },
+      "delete": {
+        "title": "Delete Fee Record",
+        "description": "Are you sure you want to delete the {type} fee for {owner}? This action cannot be undone.",
+        "confirm": "Delete",
+        "cancel": "Cancel",
+        "success": "Fee record deleted successfully"
+      }
+    },
+    "repair": {
+      "title": "Repair Service",
+      "description": "Manage repair work orders",
+      "search": "Search by title, owner or status...",
+      "add": "New Work Order",
+      "no-data": "No repair orders found",
+      "stats": {
+        "total": "Total Orders",
+        "pending": "Pending",
+        "in-progress": "In Progress"
+      },
+      "columns": {
+        "id": "ID",
+        "title": "Title",
+        "owner": "Submitter",
+        "priority": "Priority",
+        "status": "Status",
+        "handler": "Handler",
+        "image": "Image",
+        "rating": "Rating",
+        "created-at": "Created At",
+        "actions": "Actions"
+      },
+      "priority": {
+        "low": "Low",
+        "normal": "Normal",
+        "high": "High",
+        "urgent": "Urgent"
+      },
+      "status": {
+        "pending": "Pending",
+        "in-progress": "In Progress",
+        "resolved": "Resolved",
+        "closed": "Closed"
+      },
+      "form": {
+        "create-title": "New Repair Order",
+        "create-description": "Submit a new repair request",
+        "edit-title": "Edit Order",
+        "edit-description": "Update repair order information",
+        "owner": "Owner",
+        "owner-placeholder": "Select owner",
+        "title": "Title",
+        "title-required": "Title is required",
+        "description": "Description",
+        "priority": "Priority",
+        "status": "Status",
+        "handler": "Handler",
+        "handler-placeholder": "Select handler",
+        "save": "Save",
+        "cancel": "Cancel",
+        "create-success": "Repair order created successfully",
+        "update-success": "Repair order updated successfully"
+      },
+      "delete": {
+        "title": "Delete Order",
+        "description": "Are you sure you want to delete \"{title}\"? This action cannot be undone.",
+        "confirm": "Delete",
+        "cancel": "Cancel",
+        "success": "Repair order deleted successfully"
+      }
+    },
+    "announcement": {
+      "title": "Announcements",
+      "description": "Publish and manage community announcements",
+      "search": "Search by title or type...",
+      "add": "Publish Announcement",
+      "no-data": "No announcements found",
+      "stats": {
+        "total": "Total",
+        "urgent": "Urgent"
+      },
+      "columns": {
+        "id": "ID",
+        "title": "Title",
+        "type": "Type",
+        "author": "Author",
+        "published-at": "Published At",
+        "expires-at": "Expires At",
+        "actions": "Actions"
+      },
+      "type": {
+        "notice": "Notice",
+        "urgent": "Urgent",
+        "event": "Event"
+      },
+      "form": {
+        "create-title": "Publish Announcement",
+        "create-description": "Publish a new announcement",
+        "edit-title": "Edit Announcement",
+        "edit-description": "Update announcement content",
+        "title": "Title",
+        "title-required": "Title is required",
+        "content": "Content",
+        "content-required": "Content is required",
+        "type": "Type",
+        "published-at": "Published At",
+        "expires-at": "Expires At",
+        "save": "Save",
+        "cancel": "Cancel",
+        "create-success": "Announcement published successfully",
+        "update-success": "Announcement updated successfully"
+      },
+      "delete": {
+        "title": "Delete Announcement",
+        "description": "Are you sure you want to delete \"{title}\"? This action cannot be undone.",
+        "confirm": "Delete",
+        "cancel": "Cancel",
+        "success": "Announcement deleted successfully"
+      }
+    },
+    "images": {
+      "title": "Image Library",
+      "description": "View and manage all uploaded images",
+      "no-data": "No images uploaded yet",
+      "copy-url": "Copy URL",
+      "copied": "Copied",
+      "copy-failed": "Copy failed, please copy manually",
+      "upload": {
+        "button": "Upload Image",
+        "uploading": "Uploading...",
+        "success": "Image uploaded successfully"
+      },
+      "pagination": {
+        "summary": "Showing {start}-{end} of {total} images (Page {current}/{pages})"
+      },
+      "stats": {
+        "total": "Total Images",
+        "total-size": "Storage Used"
+      },
+      "delete": {
+        "title": "Delete Image",
+        "description": "Are you sure you want to delete \"{filename}\"? Any announcements referencing this image will be broken.",
+        "confirm": "Delete",
+        "cancel": "Cancel",
+        "success": "Image deleted successfully"
+      }
+    },
+    "vehicle": {
+      "title": "Vehicle Management",
+      "description": "Manage owner vehicles and parking spots",
+      "search": "Search by plate number or owner...",
+      "add": "Add Vehicle",
+      "no-data": "No vehicles found",
+      "stats": {
+        "total": "Total Vehicles"
+      },
+      "columns": {
+        "id": "ID",
+        "plate-no": "Plate No.",
+        "brand": "Brand",
+        "color": "Color",
+        "owner": "Owner",
+        "parking-no": "Parking Spot",
+        "created-at": "Registered At",
+        "actions": "Actions"
+      },
+      "form": {
+        "create-title": "Add Vehicle",
+        "create-description": "Register a new vehicle for an owner",
+        "edit-title": "Edit Vehicle",
+        "edit-description": "Update vehicle information",
+        "owner": "Owner",
+        "owner-placeholder": "Select owner",
+        "owner-required": "Please select an owner",
+        "plate-no": "Plate Number",
+        "plate-no-required": "Plate number is required",
+        "plate-no-max": "Plate number must be less than {max} characters",
+        "brand": "Brand",
+        "color": "Color",
+        "parking-no": "Parking Spot",
+        "save": "Save",
+        "cancel": "Cancel",
+        "create-success": "Vehicle added successfully",
+        "update-success": "Vehicle updated successfully"
+      },
+      "delete": {
+        "title": "Delete Vehicle",
+        "description": "Are you sure you want to delete vehicle \"{plateNo}\"? This action cannot be undone.",
+        "confirm": "Delete",
+        "cancel": "Cancel",
+        "success": "Vehicle deleted successfully"
+      }
+    },
+    "survey": {
+      "title": "Surveys",
+      "description": "Create and manage community votes and surveys",
+      "search": "Search by title...",
+      "add": "Create Survey",
+      "no-data": "No surveys found",
+      "stats": {
+        "total": "Total",
+        "active": "Active",
+        "closed": "Closed"
+      },
+      "columns": {
+        "id": "ID",
+        "title": "Title",
+        "type": "Type",
+        "status": "Status",
+        "end-at": "End Date",
+        "responses": "Responses",
+        "actions": "Actions"
+      },
+      "type": {
+        "vote": "Vote",
+        "survey": "Survey"
+      },
+      "status": {
+        "active": "Active",
+        "closed": "Closed"
+      },
+      "form": {
+        "create-title": "Create Survey",
+        "create-description": "Start a new vote or survey",
+        "edit-title": "Edit Survey",
+        "edit-description": "Update survey content",
+        "title": "Title",
+        "title-required": "Title is required",
+        "description": "Description",
+        "type": "Type",
+        "end-at": "End Date",
+        "options": "Options",
+        "option-placeholder": "Enter option content",
+        "add-option": "Add Option",
+        "save": "Save",
+        "cancel": "Cancel",
+        "create-success": "Survey created successfully",
+        "update-success": "Survey updated successfully"
+      },
+      "delete": {
+        "title": "Delete Survey",
+        "description": "Are you sure you want to delete \"{title}\"? This action cannot be undone.",
+        "confirm": "Delete",
+        "cancel": "Cancel",
+        "success": "Survey deleted successfully"
+      },
+      "results": {
+        "title": "Survey Results",
+        "votes": "{count} votes",
+        "no-data": "No votes yet"
+      },
+      "close": "Close Survey",
+      "close-confirm": "Are you sure you want to close this survey? Owners will no longer be able to vote.",
+      "close-success": "Survey closed"
+    },
+    "flow": {
+      "title": "Flow View",
+      "description": "Building → Owner → Fee / Repair hierarchy",
+      "legend-building": "Buildings",
+      "legend-owner": "Owners",
+      "legend-fee": "Fees",
+      "legend-repair": "Repairs",
+      "node-no-unit": "No unit info",
+      "node-floors": "{count} floors",
+      "node-units": "{count} units",
+      "controls-fit": "Fit View",
+      "controls-zoom-in": "Zoom In",
+      "controls-zoom-out": "Zoom Out",
+      "controls-refresh": "Refresh",
+      "detail-building": "Building Details",
+      "detail-owner": "Owner Details",
+      "detail-fee": "Fee Details",
+      "detail-repair": "Repair Details",
+      "detail-edit": "Edit",
+      "field-id": "ID",
+      "field-community-name": "Community",
+      "field-building-no": "Building No.",
+      "field-total-floors": "Floors",
+      "field-total-houses": "Total Units",
+      "field-description": "Notes",
+      "field-created-at": "Created At",
+      "field-name": "Name",
+      "field-phone": "Phone",
+      "field-email": "Email",
+      "field-community": "Community",
+      "field-building": "Building",
+      "field-house-no": "House No.",
+      "field-id-card": "ID Card",
+      "field-owner": "Owner",
+      "field-fee-type": "Fee Type",
+      "field-amount": "Amount",
+      "field-status": "Status",
+      "field-due-date": "Due Date",
+      "field-paid-at": "Paid At",
+      "field-title": "Title",
+      "field-priority": "Priority",
+      "field-handler": "Handler",
+      "field-resolved-at": "Resolved At"
+    }
+  },
+  "dashboard": {
+    "title": "My Dashboard",
+    "welcome": "Welcome back",
+    "owner-info": "My Property",
+    "no-owner": "No property linked yet",
+    "no-owner-hint": "Please contact an admin to link your account to a property",
+    "building": "Building",
+    "unit": "Unit",
+    "recent-fees": "Recent Fees",
+    "recent-repairs": "My Repairs",
+    "announcements": "Latest Announcements",
+    "no-fees": "No fee records",
+    "no-repairs": "No repair records",
+    "no-announcements": "No announcements",
+    "due-date": "Due date",
+    "paid-at": "Paid at",
+    "priority": "Priority",
+    "created-at": "Submitted",
+    "detail-announcement": "Announcement Details",
+    "detail-fee": "Fee Details",
+    "detail-repair": "Repair Details",
+    "building-label": "Building {no}"
+  },
+  "admin-config": {
+    "title": "App Config",
+    "description": "Manage global application settings",
+    "update-success": "Config updated",
+    "enabled": "Enabled",
+    "disabled": "Disabled",
+    "items": {
+      "allow_phone_register": {
+        "title": "Phone Registration",
+        "description": "Allow users to register via phone number and OTP"
+      },
+      "allow_username_register": {
+        "title": "Username Registration",
+        "description": "Allow users to register via username and email"
+      },
+      "allow_account_recovery": {
+        "title": "Account Recovery",
+        "description": "Allow users to reset their password via phone OTP"
+      },
+      "allow_wechat_login": {
+        "title": "WeChat Login",
+        "description": "Allow users to log in via WeChat OAuth. Disabling this hides the WeChat button on the login page"
+      }
+    }
+  },
+  "admin-overview": {
+    "title": "Dashboard Overview",
+    "description": "System data summary",
+    "total-owners": "Total Owners",
+    "total-buildings": "Total Buildings",
+    "monthly-fee": "Monthly Revenue",
+    "pending-repairs": "Pending Repairs",
+    "pending-workorders": "In Progress",
+    "monthly-announcements": "New Announcements",
+    "fee-trend": "6-Month Fee Trend",
+    "repair-status": "Repair Status",
+    "quick-links": "Quick Links",
+    "chart-paid": "Paid",
+    "chart-unpaid": "Unpaid",
+    "chart-overdue": "Overdue",
+    "status-pending": "Pending",
+    "status-in-progress": "In Progress",
+    "status-resolved": "Resolved",
+    "status-closed": "Closed",
+    "no-repair-data": "No repair data",
+    "goto-users": "Users",
+    "goto-buildings": "Buildings",
+    "goto-owners": "Owners",
+    "goto-fees": "Fees",
+    "goto-repairs": "Repairs",
+    "goto-announcements": "Announcements"
+  },
+  "user-fees": {
+    "title": "My Fees",
+    "description": "View and pay your property fees",
+    "tab-all": "All",
+    "tab-unpaid": "Unpaid",
+    "tab-paid": "Paid",
+    "tab-overdue": "Overdue",
+    "no-data": "No fee records",
+    "columns": {
+      "fee-type": "Fee Type",
+      "amount": "Amount",
+      "status": "Status",
+      "due-date": "Due Date",
+      "actions": "Actions"
+    },
+    "pay": "Pay Now",
+    "pay-dialog-title": "Confirm Payment",
+    "pay-dialog-description": "Are you sure you want to pay {feeType} ¥{amount}?",
+    "pay-confirm": "Confirm Payment",
+    "pay-cancel": "Cancel",
+    "pay-success": "Payment successful",
+    "pay-error": "Payment failed, please try again"
+  },
+  "user-repairs": {
+    "title": "My Repairs",
+    "description": "Track your repair requests",
+    "tab-all": "All",
+    "tab-pending": "Pending",
+    "tab-in-progress": "In Progress",
+    "tab-resolved": "Awaiting Review",
+    "tab-closed": "Closed",
+    "no-data": "No repair records",
+    "columns": {
+      "title": "Title",
+      "priority": "Priority",
+      "status": "Status",
+      "handler": "Handler",
+      "created-at": "Submitted",
+      "actions": "Actions"
+    },
+    "rate": "Rate",
+    "rated": "Rated",
+    "rating-dialog-title": "Rate Service",
+    "rating-dialog-description": "Please rate this repair service",
+    "rating-score": "Score",
+    "rating-comment": "Comment (optional)",
+    "rating-comment-placeholder": "Share your experience...",
+    "rating-confirm": "Submit Rating",
+    "rating-cancel": "Cancel",
+    "rating-success": "Rating submitted",
+    "rating-error": "Failed to submit rating, please try again",
+    "handler-label": "Handler"
+  },
+  "user-vehicles": {
+    "title": "My Vehicles",
+    "description": "View your registered vehicles and parking spots",
+    "no-data": "No vehicles registered",
+    "no-data-hint": "Please contact the property manager to register your vehicle",
+    "plate-no": "Plate No.",
+    "brand": "Brand",
+    "color": "Color",
+    "parking-no": "Parking Spot",
+    "created-at": "Registered At",
+    "no-parking": "Not assigned"
+  },
+  "user-surveys": {
+    "title": "Surveys",
+    "description": "Participate in community votes and surveys",
+    "tab-active": "Active",
+    "tab-closed": "Closed",
+    "no-data": "No surveys available",
+    "ends-at": "Ends: {date}",
+    "voted": "Voted",
+    "vote": "Vote Now",
+    "vote-dialog-title": "Cast Your Vote",
+    "vote-submit": "Submit Vote",
+    "vote-cancel": "Cancel",
+    "vote-success": "Vote submitted",
+    "already-voted": "You have already voted",
+    "results-votes": "{count} votes",
+    "closed-label": "Closed",
+    "type-vote": "Vote",
+    "type-survey": "Survey"
+  },
+  "profile": {
+    "title": "My Profile",
+    "description": "View and update your profile information",
+    "account-info": "Account Information",
+    "account-info-description": "Your account details and membership info",
+    "personal-info": "Personal Information",
+    "personal-info-description": "Update your name and email address",
+    "username": "Username",
+    "email": "Email",
+    "email-placeholder": "Enter your email address",
+    "email-invalid": "Please enter a valid email address",
+    "phone": "Phone",
+    "first-name": "First Name",
+    "last-name": "Last Name",
+    "edit": "Edit Profile",
+    "cancel": "Cancel",
+    "save": "Save Changes",
+    "update-success": "Profile updated successfully",
+    "no-email": "No email set",
+    "no-phone": "No phone set",
+    "member-since": "Member since",
+    "last-updated": "Last updated",
+    "status-active": "Active",
+    "status-inactive": "Inactive",
+    "change-password": "Change Password",
+    "current-password": "Current Password",
+    "current-password-required": "Current password is required",
+    "new-password": "New Password",
+    "new-password-min": "New password must be at least 6 characters",
+    "confirm-password": "Confirm New Password",
+    "passwords-not-match": "Passwords do not match",
+    "change-password-success": "Password changed successfully"
+  },
+  "chat-widget": {
+    "title": "AI Assistant",
+    "welcome": "Hi, I am your property AI assistant. Ask me about fees, repairs, and announcements.",
+    "typing": "AI is typing...",
+    "input-placeholder": "Type your question and press Enter...",
+    "login-required": "Please log in before using the AI assistant",
+    "service-error": "AI service error",
+    "service-unavailable": "AI service is unavailable",
+    "empty-reply": "No reply received, please try again.",
+    "request-failed": "Request failed: "
+  }
+}
